@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Página Épica — Mounstrua</title>
+  <link rel="stylesheet" href="ARCHIVO 1.CSS">
+</head>
+<body>
+  <div class="scene">
+    <!-- Partículas / orbes decorativos -->
+    <div class="orb o1"></div>
+    <div class="orb o2"></div>
+    <div class="orb o3"></div>
+    <div class="orb o4"></div>
+    <div class="orb o5"></div>
+
+    <header class="topbar">
+      <div class="logo">MONSTRU<span>SA</span></div>
+      <nav>
+        <a href="#show">Show</a>
+        <a href="#features">Funciones</a>
+        <a href="#contact">Contacto</a>
+      </nav>
+    </header>
+
+    <main class="hero" id="show">
+      <div class="hero-inner">
+        <h1 class="neon">Desata lo Épico</h1>
+        <p class="subtitle">Una plantilla visualmente monstruosa: neón, movimiento y una presencia imponente.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#features">Ver funciones</a>
+          <a class="btn btn-ghost" href="#contact">Contáctame</a>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-card">
+          <h3>Fuerza</h3>
+          <p>Poder visual que impresiona desde el primer segundo.</p>
+        </div>
+        <div class="panel-card">
+          <h3>Movimiento</h3>
+          <p>Animaciones suaves y reactivas sin sobrecargar.</p>
+        </div>
+        <div class="panel-card">
+          <h3>Personalizable</h3>
+          <p>Cambia colores, tipografías y efectos fácilmente.</p>
+        </div>
+      </div>
+    </main>
+
+    <section id="features" class="features">
+      <h2>Características destacadas</h2>
+      <div class="features-grid">
+        <article class="feature">
+          <h4>Neón dinámico</h4>
+          <p>Texto con glow y movimiento sutil.</p>
+        </article>
+        <article class="feature">
+          <h4>Orbes animadas</h4>
+          <p>Fondo con orbes que flotan y cambian escala/blur.</p>
+        </article>
+        <article class="feature">
+          <h4>Botones llamativos</h4>
+          <p>Hover con ripple y brillo.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Contáctame</h2>
+      <form class="contact-form" onsubmit="event.preventDefault(); alert('Demo: mensaje enviado'); this.reset();">
+        <input type="text" placeholder="Tu nombre" required>
+        <input type="email" placeholder="Tu correo" required>
+        <textarea placeholder="Tu mensaje" required></textarea>
+        <div class="buttons">
+          <button class="btn btn-primary" type="submit">Enviar</button>
+          <button class="btn btn-ghost" type="button" onclick="this.closest('form').reset()">Limpiar</button>
+        </div>
+      </form>
+    </section>
+
+    <footer class="footer">
+      <small>© <span id="year"></span> MONSTRUSA — Diseño épico</small>
+    </footer>
+  </div>
+
+  <script>
+    // año dinámico
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
